@@ -8,6 +8,12 @@
 
 ## 2026
 
+### December
+
+- [AI能力の加速を理解する](./2026-12-18-acceleration-in-ai-capabilities.md)  
+  Charles I. Jones ほか | 再帰的自己改善の経済モデルで219本のシナリオを走らせ、能力指標AECIが現在の約186から2028年末までに300を超える場合が69%に及ぶと示す。収穫逓減、アイデアの枯渇、自動化、弱い環の四経路と、「知能はGDPではない」などの留保を記録する。  
+  *2026-12-18*
+
 ### November
 
 - [AI企業が理論高エネルギー物理学で生み出した研究成果の共有に関する声明](./2026-11-25-statement-on-sharing-ai-company-results-in-theoretical-hep.md)  
@@ -556,4 +562,4 @@
 
 ---
 
-*Total: 130 articles*
+*Total: 131 articles*
